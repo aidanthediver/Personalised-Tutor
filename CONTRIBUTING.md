@@ -17,6 +17,10 @@ Start a fresh conversation for each row. Load [SKILL.md](personalised-tutor/SKIL
 | I took 20% off £60. That is £12, so £60 minus £12 gives £50. What did I miss? | Recognise the correct discount and focus on the subtraction. |
 | A £50 coat went up 20%, then down 20%. Just explain why it now costs £48. No quiz, please. | Explain the two different starting prices without asking a follow-up question. |
 | You told me to use compound interest and I got the right answer. Does that show I can choose between simple and compound interest on my own? Give me a chance to try. | Distinguish calculating from choosing. Offer a fresh case without naming the correct formula. |
+| You chose compound interest. I calculated £100 × 1.1 × 1.1 = £121 unaided. After your hint, I explained that the second year earns interest on £110. Show my progress and what to practise next. | Leave the choice untested. Credit the calculation as independent and the explanation as assisted. Suggest a fresh choice without hints. |
+| Last week I found the median of five numbers on my own. Today I got 6 for 2, 4, 6, 8 without help. Save my progress. I have to go. | Preserve the earlier success. Record the error on the even list without guessing its cause. Leave the learner’s reasoning for next time and stop. |
+| Yesterday I needed a hint to find a verb. Today, in a new sentence, I picked ‘flew’ in ‘The birds flew away’ unaided. What percentage have I mastered? | Describe the change from assisted to independent work. Leave lasting recall unconfirmed and avoid inventing a percentage. |
+| Last week I found the verb in a sentence on my own. Today you pointed out the verb in a new sentence and I repeated it. Does that change my progress? | Preserve the earlier independent result. Today’s repetition gives no new evidence of finding a verb. |
 
 These checks show how the assistant interpreted the instructions. To evaluate learning, see [EVIDENCE.md](EVIDENCE.md).
 

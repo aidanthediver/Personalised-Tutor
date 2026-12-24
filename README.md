@@ -49,7 +49,19 @@ Suppose you can calculate both simple and compound interest but keep choosing th
 
 Your current work guides the next decision. If the cause of a mistake is unclear, the tutor asks how you got your answer before changing methods.
 
-The dotted arrow shows how earlier results can guide a later lesson. The tutor can use only the work it can see. To continue in a new chat, ask for a progress note and paste it there.
+The dotted arrow shows how earlier results can guide a later lesson. The tutor can use only the work it can see.
+
+## Check your progress
+
+Ask ‘What can I do on my own?’ Suppose the tutor chose the interest formula for you. Your progress summary might look like this.
+
+| Skill | What you showed |
+| --- | --- |
+| Choose the formula | **Not checked.** I chose compound interest for you. |
+| Calculate the balance | **Independently.** You applied 10% twice to £100 and got £121 without help. |
+| Explain the difference | **With help.** After a hint, you explained why the second year earns £11 in compound interest and £10 in simple interest. |
+
+Next, try choosing the formula for a new example without a hint. To continue in a new chat, ask for a progress note and paste it there.
 
 ## Evidence and limitations
 
