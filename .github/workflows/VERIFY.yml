@@ -25,3 +25,29 @@ jobs:
         run: |
           git fsck --no-dangling
           git log --root --diff-merges=first-parent --check --format= HEAD
+
+      - name: Check skill metadata and local documentation links
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs')
+          const assert = require('node:assert/strict')
+          const path = require('node:path')
+          const folder = 'personalised-tutor'
+          const docs = ['README.md', 'CONTRIBUTING.md', 'EVIDENCE.md', folder + '/SKILL.md']
+          for (const file of docs) {
+            const text = fs.readFileSync(file, 'utf8').trim()
+            assert(text, file + ' is empty')
+            if (file.endsWith('/SKILL.md')) {
+              const header = text.match(/^---\nname: ([a-z0-9-]+)\ndescription: (.+)\n---\n/)
+              assert(header, 'Check the skill name and one-line description')
+              assert.equal(header[1], folder)
+              assert(header[2].trim() && header[2].length <= 1024, 'Check description length')
+              assert(text.slice(header[0].length).trim(), 'Missing teaching instructions')
+            }
+            for (const [, link] of text.matchAll(/\]\(([^)]+)\)/g)) {
+              if (/^(?:https?:|mailto:|#)/i.test(link)) continue
+              const target = path.join(path.dirname(file), link.split('#')[0])
+              assert(fs.existsSync(target), file + ' has a broken link to ' + link)
+            }
+          }
+          NODE
