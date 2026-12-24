@@ -9,6 +9,8 @@ The links below distinguish research on learning from professional guidance on a
 | Instruction | Evidence and limits |
 | --- | --- |
 | Define the goal and examine the learner’s work | [AERO’s planning guide](https://www.edresearch.edu.au/sites/default/files/2025-03/aero-practice-guide-develop-teaching-learning-plan-aa.pdf) recommends specifying what would count as success. [Stanford’s tutoring guidance](https://nssa.stanford.edu/toolkit-tutoring-programs/personalizing-a-tutoring-session) distinguishes missing prerequisites, misconceptions, and insufficient practice. These are professional recommendations. |
+| Show what success looks like for each skill | [Brookhart](https://doi.org/10.3389/feduc.2018.00022) explains how rubrics pair criteria with descriptions of performance. [Panadero and colleagues](https://doi.org/10.1007/s10648-023-09823-4) found a moderate average benefit for academic performance. The effects on self-regulated learning and self-efficacy were less certain. |
+| Help learners review progress and decide what to practise | [Dignath and colleagues](https://doi.org/10.1007/s10648-023-09718-4) found an average improvement in academic achievement when learners used tools to monitor their own work. [AERO](https://www.edresearch.edu.au/guides-resources/practice-guides/monitor-progress) recommends using evidence of understanding to adjust instruction. |
 | Supply missing knowledge | [Alfieri and colleagues](https://doi.org/10.1037/a0021017) found that explicit teaching generally outperformed unguided discovery. Guided discovery with feedback also helped. The findings allow several sound ways to introduce a concept. |
 | Recall and revisit | [A review of 222 studies](https://pubmed.ncbi.nlm.nih.gov/33683913/) supports classroom quizzing. [A review of 22 classroom reports](https://pubmed.ncbi.nlm.nih.gov/40564553/) favours spacing practice over time. Neither prescribes one interval for everyone. |
 | Demonstrate a procedure, then reduce help | [A synthesis of 55 maths studies](https://doi.org/10.1007/s10648-023-09745-1) supports correct worked examples. [A review of 60 experiments](https://doi.org/10.1016/j.learninstruc.2025.102142) found that less experienced learners generally benefited from more help. Results varied by subject. |
@@ -20,6 +22,8 @@ The links below distinguish research on learning from professional guidance on a
 
 ## What still needs testing?
 
+**How to describe progress.** [Koenka and colleagues](https://eric.ed.gov/?id=EJ1308363) found that school pupils who received written comments generally performed better than those who received grades. The tutor describes each skill separately so that help with one step does not obscure independent work on another. Whether an AI can apply these four descriptions reliably, or whether they help more than scores, remains untested.
+
 **How long to persist.** A [preprint involving 400 adults](https://arxiv.org/abs/2611.20061) found that guided correction improved performance on similar maths problems but took nearly twice as long as explanations. It did not compare hint limits. The tutor uses the learner’s ability to make the next decision independently as a practical check.
 
 **When to switch.** [Adaptive support in geometry](https://doi.org/10.1111/j.1756-8765.2008.01011.x) improved results in a laboratory, with mixed classroom findings. The tutor’s rules for trying an alternative, returning to an earlier method, or trying a third approach are design choices. One success after a switch cannot establish what caused it.
@@ -30,4 +34,4 @@ The links below distinguish research on learning from professional guidance on a
 
 ## How to test the claim
 
-Give learners with comparable starting knowledge the same goal and teaching time. Randomly assign them to the same model with a fixed sequence of the same methods or with this skill. Compare independent performance immediately and after a delay. Use unfamiliar cases for application goals. Record time and assistance separately. Scripted dialogue can test whether the tutor follows instructions. Only learner outcomes can test whether the instruction helps.
+Give learners with comparable starting knowledge the same goal and teaching time. Randomly assign them to the same model with a fixed sequence of the same methods or with this skill. Compare independent performance immediately and after a delay. Use unfamiliar cases for application goals. Record time and assistance separately. To isolate the effect of the progress summaries, compare the same tutor with and without them. Scripted dialogue can test whether the tutor follows instructions. Only learner outcomes can test whether the instruction helps.
