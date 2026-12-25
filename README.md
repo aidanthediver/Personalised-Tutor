@@ -22,7 +22,9 @@ These instructions follow the linked platform guides. Availability varies by acc
 
 ## How the tutor adapts
 
-The tutor starts with what you want to do independently. It checks what you already know, then chooses a teaching method supported by research for that task.
+The tutor identifies the skills your goal requires. It uses your recent work or a short task without hints to decide where to start. One problem can show whether you can choose a method, use it, and explain your answer.
+
+Once the tutor knows where to start, it begins teaching. It checks other skills as they come up and adjusts the help you receive. If you ask for an explanation first, you get it straight away.
 
 ```mermaid
 flowchart TD
